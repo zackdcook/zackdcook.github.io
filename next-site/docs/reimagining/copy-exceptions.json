@@ -273,5 +273,10 @@
     "path": "next-site/app/layout.tsx",
     "text": "Opening a new leaf…",
     "reason": "Zack requested a plain Loading label with animated dots on October 26, 2026."
+  },
+  {
+    "path": "next-site/app/aboutme/page.tsx",
+    "text": "By day, I’m an industrial engineer for Publix Manufacturing, classically trained as a chemical engineer at the University of Florida. At dawn and dusk, I’m a self-taught aspiring author. And in whatever time I have left, I collect hobbies. So many hobbies. Please, in the name of all things holy, don’t tempt me with another one.",
+    "reason": "Owner requested employer-neutral bio on December 2, 2026."
   }
 ]

@@ -17,7 +17,6 @@ export default function AboutMe() {
     url: `${site.url}/aboutme`, image: `${site.url}/images/portrait.webp`,
     jobTitle: "Senior Manufacturing Industrial Engineer",
     alumniOf: { "@type": "CollegeOrUniversity", name: "University of Florida" },
-    worksFor: { "@type": "Organization", name: "Publix" },
     homeLocation: { "@type": "City", name: "Lakeland, Florida" },
     knowsAbout: ["Fiction writing", "Industrial engineering", "Chemical engineering", "Lean Six Sigma"],
     sameAs: ["https://github.com/zackdcook", site.linkedin, site.instagram, site.threads],
@@ -43,7 +42,7 @@ export default function AboutMe() {
 
       <p><span className={styles.ink}>Hello there!</span></p>
 
-      <p><span className={styles.ink}>By day, I’m an industrial engineer for Publix Manufacturing, classically trained as a chemical engineer at the University of Florida. At dawn and dusk, I’m a self-taught aspiring author. And in whatever time I have left, I collect hobbies. So many hobbies. Please, in the name of all things holy, don’t tempt me with another one.</span></p>
+      <p><span className={styles.ink}>By day, I’m a manufacturing industrial engineer for The South’s favorite supermarket, classically trained as a chemical engineer at the University of Florida. At dawn and dusk, I’m a self-taught aspiring author. And in whatever time I have left, I collect hobbies. So many hobbies. Please, in the name of all things holy, don’t tempt me with another one.</span></p>
 
       </div>
       </section>
